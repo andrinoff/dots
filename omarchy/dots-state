@@ -1,9 +1,12 @@
 theme sketchbook
 icons papercraft
-background 01-tree.jpg
+background 15-ridge.jpg
 repo omarchy/themes/midnight https://github.com/JaxonWright/omarchy-midnight-theme.git
 repo omarchy/themes/monochrome https://github.com/Swarnim114/omarchy-monochrome-theme
 repo omarchy/themes/nothing-dark https://github.com/xvvhang/omarchy-nothing-dark-theme
 repo omarchy/themes/onyx https://github.com/ggregoro/onyx
 repo omarchy/themes/rose-pine-dark https://github.com/guilhermetk/omarchy-rose-pine-dark
+repo omarchy/plugins/angelos.lyrics https://github.com/ilyamaximusaws/omarchy-live-lyrics.git
 repo omarchy/plugins/codesdilkhush.sysmon https://github.com/codesdilkhush/omarchy-sysmon.git
+repo omarchy/plugins/dealenx.media-play-control https://github.com/dealenx/omarchy-media-play-control.git
+repo omarchy/plugins/ubruckhaus.settings-manager https://github.com/uBruckhaus/omarchy-settings-manager.git

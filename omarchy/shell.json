@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "glassy",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -55,14 +55,19 @@
           "id": "andrinoff.workspaces"
         },
         {
-          "id": "omarchy.media"
+          "id": "omarchy.spacer",
+          "size": 16
+        },
+        {
+          "albumArtOnly": true,
+          "albumArtSize": 15,
+          "hideWhenIdle": true,
+          "id": "dealenx.media-play-control",
+          "showControls": false,
+          "showSeekControls": false
         },
         {
           "id": "omarchy.indicators"
-        },
-        {
-          "id": "omarchy.spacer",
-          "size": 16
         }
       ],
       "right": [
@@ -95,9 +100,6 @@
         }
       ],
       "tray": [
-        {
-          "id": "omarchy.system-update"
-        },
         {
           "id": "omarchy.monitor"
         },
