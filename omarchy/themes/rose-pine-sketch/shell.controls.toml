@@ -1,0 +1,28 @@
+[controls]
+# Buttons, dropdowns and tabs are drawn as pen outlines, not filled pills.
+normal-color        = "#e0def4"
+normal-fill-alpha   = 0.0
+normal-border       = "#908caa"
+normal-border-width = 1
+normal-border-alpha = 0.4
+
+hover-cursor-color        = "#ebbcba"
+hover-cursor-fill-alpha   = 0.08
+hover-cursor-border       = "#ebbcba"
+hover-cursor-border-width = 1
+hover-cursor-border-alpha = 0.8
+
+focus-color        = "#ebbcba"
+focus-fill-alpha   = 0.08
+focus-border       = "#ebbcba"
+focus-border-width = 1
+focus-border-alpha = 1.0
+
+selected-color        = "#ebbcba"
+selected-fill-alpha   = 0.12
+selected-border       = "#ebbcba"
+selected-border-width = 1
+selected-border-alpha = 1.0
+
+pressed-fill-alpha   = 0.22
+selection-fill-alpha = 0.35

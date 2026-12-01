@@ -1,0 +1,15 @@
+[menu]
+background                = "#191724"
+background-alpha          = 1.0
+text                      = "#e0def4"
+border                    = "hyprland.active-border"
+border-alpha              = 1.0
+border-width              = 1
+scrim                     = "#0d0c12"
+scrim-alpha               = 0.72
+# Inverse selection, like a highlighter dragged across the page.
+selected-background       = "#ebbcba"
+selected-background-alpha = 1.0
+selected-text             = "#191724"
+selected-border           = "#ebbcba"
+selected-border-alpha     = 1.0

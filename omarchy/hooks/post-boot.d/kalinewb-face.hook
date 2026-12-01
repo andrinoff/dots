@@ -1,0 +1,17 @@
+#!/bin/bash
+#
+# Face ID (kalinewb.face): check that face unlock still works after post-boot.
+#
+# Written by the plugin (bin/omarchy-face-health install-hooks) and removed by
+# Face ID's Remove. If the plugin is no longer installed, this file deletes
+# itself. It never makes the update fail.
+
+health=$HOME/.config/omarchy/plugins/kalinewb.face/bin/omarchy-face-health
+
+if [[ ! -x $health ]]; then
+  rm -f -- "$0"
+  exit 0
+fi
+
+"$health" post-boot || true
+exit 0

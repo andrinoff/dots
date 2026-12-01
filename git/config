@@ -1,6 +1,6 @@
 [user]
-	name = drew
-	email = me@andrinoff.com
+	name = a
+	email = a@b
 	signingkey = C2E661E4E4BA9F53
 [commit]
 	gpgsign = true
@@ -153,3 +153,5 @@
 [credential "https://gist.github.com"]
 	helper = 
 	helper = !gh auth git-credential
+[protocol "file"]
+	allow = always

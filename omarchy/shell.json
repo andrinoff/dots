@@ -1,10 +1,10 @@
 {
   "bar": {
-    "background": "opaque",
+    "background": "glassy",
     "layout": {
       "center": [
         {
-          "format": "h:mm AP",
+          "format": "ddd d MMM h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "omarchy.clock",
           "verticalFormat": "HH\n—\nmm"
@@ -55,10 +55,6 @@
           "id": "andrinoff.workspaces"
         },
         {
-          "id": "omarchy.spacer",
-          "size": 16
-        },
-        {
           "albumArtOnly": true,
           "albumArtSize": 15,
           "hideWhenIdle": true,
@@ -71,10 +67,6 @@
         }
       ],
       "right": [
-        {
-          "id": "omarchy.spacer",
-          "size": 20
-        },
         {
           "id": "omarchy.tray"
         },
@@ -102,6 +94,9 @@
       "tray": [
         {
           "id": "omarchy.monitor"
+        },
+        {
+          "id": "omarchy.tailscale"
         },
         {
           "id": "superwhisper.panel"
