@@ -77,7 +77,7 @@ behavior:
   enable_lyrics: true
   announcement_feed_url: null
   enable_monthly_recap_prompt: true
-  pin_community_playlist: true
+  pin_community_playlist: false
   liked_icon: ♥
   shuffle_icon: 🔀
   repeat_track_icon: 🔂

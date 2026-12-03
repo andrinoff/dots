@@ -1,9 +1,9 @@
 -- Change the default Omarchy look'n'feel.
 
 -- Cursor theme and size.
-hl.env("XCURSOR_THEME", "Vision-Black")
+hl.env("XCURSOR_THEME", "Fluent-cursors")
 hl.env("XCURSOR_SIZE", "10")
-hl.env("HYPRCURSOR_THEME", "Vision-Black")
+hl.env("HYPRCURSOR_THEME", "Fluent-cursors")
 hl.env("HYPRCURSOR_SIZE", "10")
 
 -- Opt another application in to Omarchy's standard transparency.
@@ -50,9 +50,8 @@ hl.config({
   },
 })
 
--- Ghostty and Zen stay see-through but sharp: no frosted blur behind them.
--- Re-blurring behind a busy browser every frame is what made Zen freeze.
-o.window({ class = "^(com\\.mitchellh\\.ghostty|zen)$" }, { no_blur = true })
+-- Ghostty stays see-through but sharp: no frosted blur behind it.
+o.window({ class = "^com\\.mitchellh\\.ghostty$" }, { no_blur = true })
 
 -- Blur behind the shell's see-through cards (notifications, OSD, popovers); the
 -- launcher and menus stay crisp.

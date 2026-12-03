@@ -74,3 +74,4 @@
 /omarchy/backup-*/
 /omarchy/plugins/superwhisper-panel
 /systemd/user/*.wants/
+/gh/hosts.yml
