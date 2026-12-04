@@ -37,6 +37,7 @@ match-brackets = true
 square-borders = true
 completion-border = false
 completion-background = true
+collab-name = "Drew Smirnoff"
 
 [editor.status-bar-modes]
 normal = { text = " ", fg = "", bg = ""}

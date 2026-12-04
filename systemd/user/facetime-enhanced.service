@@ -1,5 +1,5 @@
 [Unit]
-Description=FaceTime Enhanced virtual camera (/dev/video1)
+Description=FaceTime Enhanced camera (tuned MacBook webcam)
 
 [Service]
 ExecStart=/home/andrinoff/.local/bin/facetime-enhanced
