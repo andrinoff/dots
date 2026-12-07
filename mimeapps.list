@@ -42,6 +42,7 @@ application/x-extension-xhtml=zen.desktop
 application/x-extension-xht=zen.desktop
 x-scheme-handler/slack=slack.desktop
 video/mp4=omaview.desktop
+x-scheme-handler/matcha=matcha-protocol.desktop
 
 [Added Associations]
 x-scheme-handler/http=zen.desktop;

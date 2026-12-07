@@ -10,13 +10,37 @@
       "auth_method": "password",
       "protocol": "imap",
       "pop3_port": 995
+    },
+    {
+      "id": "9fa92fee-6e98-4f4f-823c-8d87c56dadcc",
+      "name": "Drew Smirnoff",
+      "email": "drew@charm.land",
+      "service_provider": "gmail",
+      "fetch_email": "drew@charm.land",
+      "catch_all": true,
+      "auth_method": "password",
+      "protocol": "imap",
+      "pop3_port": 995
+    },
+    {
+      "id": "3ba6f83f-eea2-4d31-8685-c4f672d8f37b",
+      "name": "Drew Smirnoff",
+      "email": "qlostro@gmail.com",
+      "service_provider": "gmail",
+      "fetch_email": "qlostro@gmail.com",
+      "auth_method": "password",
+      "protocol": "imap",
+      "pop3_port": 995
     }
   ],
+  "auto_load_remote_images": true,
   "hide_tips": true,
   "enable_split_pane": true,
   "split_pane_orientation": "vertical",
+  "disable_spell_suggestions": true,
   "theme": "Sketchbook",
   "date_format": "DD/MM/YYYY HH:MM",
   "has_seen_setup_guide": true,
-  "mouse_enabled": true
+  "mouse_enabled": true,
+  "show_original_on_reply": true
 }

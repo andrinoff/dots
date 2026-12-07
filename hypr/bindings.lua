@@ -89,3 +89,15 @@ o.window("org\\.omarchy\\.matcha", {
   move = "monitor_w*0.15 monitor_h*0.04",
 })
 o.rebind("ALT + M", "Matcha dropdown", hl.dsp.workspace.toggle_special("matcha"))
+
+-- Dictation keys from before Alt + Space and Right Alt became the defaults.
+-- Remove these lines to give the keys back to applications.
+if o.dictation_installed and o.dictation_installed() then
+  o.rebind("SUPER + CTRL + X", "Toggle dictation", "omarchy-dictation toggle")
+  o.bind_hold("F9", "Start dictation (push-to-talk)", "omarchy-dictation start", "Stop dictation (push-to-talk)", "omarchy-dictation stop")
+end
+
+-- Alt + - / Alt + + shrink and grow the focused window (replaces Alt + + switching to workspace 10).
+-- Key codes because + shares the 0 key with workspace 10 on Programmer Dvorak.
+o.rebind("ALT + code:19", "Grow window", hl.dsp.window.resize({ x = 50, y = 50, relative = true }), { repeating = true })
+o.bind("ALT + code:48", "Shrink window", hl.dsp.window.resize({ x = -50, y = -50, relative = true }), { repeating = true })

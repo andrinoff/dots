@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "opaque",
     "layout": {
       "center": [
         {
@@ -85,6 +85,9 @@
           "id": "omarchy.bluetooth"
         },
         {
+          "id": "omarchy.mv7plus"
+        },
+        {
           "id": "omarchy.audio"
         },
         {
@@ -97,9 +100,6 @@
         },
         {
           "id": "omarchy.tailscale"
-        },
-        {
-          "id": "superwhisper.panel"
         }
       ]
     },
@@ -116,7 +116,8 @@
       "monologue",
       "cliamp"
     ],
-    "position": "bottom"
+    "position": "bottom",
+    "visibility": "hidden"
   },
   "idle": {
     "lock": 300,

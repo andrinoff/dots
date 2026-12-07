@@ -1,0 +1,19 @@
+#!/bin/bash
+
+# Keep the locally built PipeWire (~/src/build/pipewire, provides
+# pipewire-speaker-graph=2) that speakerguardd-v2 needs. Without this, the
+# downgrade-capable refresh swaps it for the stock build and the transaction
+# fails. Rebuild in ~/src/build/pipewire when a newer PipeWire is wanted.
+# alsa-ucm-conf-aurora is held too: ~/src/build/alsa-ucm-conf-aurora carries
+# aurora-silicon/alsa-ucm-conf-asahi#34 (no raw Speaker device under sgv2).
+
+set -e
+
+compgen -G '/var/lib/pacman/local/speakerguardd-v2-*' >/dev/null || exit 0
+
+CONF=/etc/pacman.conf
+MARKER='# hold-patched-pipewire (~/.config/omarchy/hooks/pre-refresh-pacman.d)'
+PKGS='alsa-ucm-conf-aurora alsa-card-profiles gst-plugin-pipewire libpipewire pipewire pipewire-alsa pipewire-audio pipewire-jack pipewire-pulse'
+
+grep -qxF "$MARKER" "$CONF" && exit 0
+sudo sed -i "/^\[options\]/a $MARKER\nIgnorePkg = $PKGS" "$CONF"
