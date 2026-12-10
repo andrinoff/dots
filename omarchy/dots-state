@@ -1,3 +1,7 @@
 theme sketchbook
 icons papercraft
-background 03-hands.jpg
+background 04-saturn.jpg
+repo omarchy/plugins/io.github.mivor7.stats https://github.com/mivor7/omarchy-stats.git
+repo omarchy/plugins/jvdp.launcher https://github.com/jvdp11/omarchy-launcher.git
+repo omarchy/plugins/neroa.ringlight https://github.com/oneroa/omarchy-ring-light.git
+repo omarchy/plugins/typecraft.omacast https://github.com/typecraft-dev/oma-cast.git

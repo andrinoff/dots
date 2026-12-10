@@ -1,0 +1,23 @@
+{
+  "calendars": [
+    {
+      "color": "#7aa2f7",
+      "enabled": true,
+      "name": "Shared",
+      "url": "https://calendar.google.com/calendar/ical/c_e56d2d1edab17d3431c4c6ac8e6e76b25f8f449953d5ce5a04d1fb2f17f14c8b%40group.calendar.google.com/private-7d3589fd2e37b364ea61a13d61a05d50/basic.ics"
+    },
+    {
+      "color": "#9ece6a",
+      "enabled": true,
+      "name": "Personal",
+      "url": "https://calendar.google.com/calendar/ical/qlostro%40gmail.com/private-68efd4d9a38d80d992a6f27fb6a60c65/basic.ics"
+    },
+    {
+      "color": "#e0af68",
+      "enabled": true,
+      "name": "Work",
+      "url": "https://calendar.google.com/calendar/ical/drew%40charm.land/public/basic.ics"
+    }
+  ],
+  "refreshMinutes": 15
+}

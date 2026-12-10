@@ -17,7 +17,7 @@ inlay-hints = true
 status-bar = ["mode", "git", "notification"]
 background = false
 cursor-shape = { normal = "block", insert = "block", select = "underline"}
-cursor-blink = true
+cursor-blink = false
 relative-line-numbers = true
 cursor-number-align = "left"
 problems-all-files = true
@@ -33,7 +33,7 @@ bufferline = "never"
 cursor-color = {normal = "#fff", insert = "#fff", select = "#fff"}
 whitespace = "none"
 hide-secrets = true
-match-brackets = true
+match-brackets = false
 square-borders = true
 completion-border = false
 completion-background = true

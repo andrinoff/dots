@@ -1,0 +1,147 @@
+{
+  "bar": {
+    "background": "none",
+    "layout": {
+      "center": [
+        {
+          "format": "ddd d MMM h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "omarchy.clock",
+          "verticalFormat": "HH\n—\nmm"
+        }
+      ],
+      "centerBegin": [],
+      "centerEnd": [
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "cities": [
+            {
+              "name": "Tbilisi",
+              "zone": "Asia/Tbilisi"
+            },
+            {
+              "name": "Los Angeles",
+              "people": [
+                "@fablemodem"
+              ],
+              "zone": "America/Los_Angeles"
+            },
+            {
+              "name": "New York",
+              "people": [
+                "@meowgorithm"
+              ],
+              "zone": "America/New_York"
+            },
+            {
+              "lat": 32.61263,
+              "lon": -87.66945,
+              "name": "Cedarville",
+              "people": [
+                "@taciturnaxolotl"
+              ],
+              "region": "Alabama, US",
+              "zone": "America/Chicago"
+            }
+          ],
+          "id": "omarchy.elsewhen",
+          "units": "C"
+        }
+      ],
+      "left": [
+        {
+          "id": "andrinoff.workspaces"
+        },
+        {
+          "albumArtOnly": true,
+          "albumArtSize": 15,
+          "hideWhenIdle": true,
+          "id": "dealenx.media-play-control",
+          "showControls": false,
+          "showSeekControls": false
+        },
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "io.github.mivor7.stats"
+        },
+        {
+          "defaultTop": "btop",
+          "id": "codesdilkhush.sysmon",
+          "showPercentage": true
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.mv7plus"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.power"
+        }
+      ],
+      "tray": [
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "omarchy.tailscale"
+        },
+        {
+          "id": "neroa.ringlight"
+        }
+      ]
+    },
+    "position": "bottom"
+  },
+  "dock": {
+    "pinned": [
+      "folio",
+      "omarchy-browser",
+      "omarchy-terminal",
+      "omacalc",
+      "omawrite",
+      "hype",
+      "monologue",
+      "cliamp"
+    ],
+    "position": "bottom",
+    "visibility": "hidden"
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
+    {
+      "id": "andrinoff.yubikey-unlock"
+    },
+    {
+      "id": "andrinoff.lock"
+    }
+  ],
+  "version": 1,
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
+  "cloneSourceRestores": [
+    "andrinoff.lock"
+  ]
+}

@@ -1,13 +1,14 @@
 {
   "bar": {
-    "background": "opaque",
+    "background": "none",
     "layout": {
       "center": [
         {
           "format": "ddd d MMM h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
-          "id": "omarchy.clock",
-          "verticalFormat": "HH\n—\nmm"
+          "id": "andrinoff.clock",
+          "verticalFormat": "HH\n—\nmm",
+          "weekStartDay": "monday"
         }
       ],
       "centerBegin": [],
@@ -71,6 +72,12 @@
           "id": "omarchy.tray"
         },
         {
+          "id": "superwhisper.pods"
+        },
+        {
+          "id": "io.github.mivor7.stats"
+        },
+        {
           "defaultTop": "btop",
           "id": "codesdilkhush.sysmon",
           "showPercentage": true
@@ -100,10 +107,14 @@
         },
         {
           "id": "omarchy.tailscale"
+        },
+        {
+          "id": "neroa.ringlight"
         }
       ]
     },
-    "position": "top"
+    "position": "bottom",
+    "id": "andrinoff.bar"
   },
   "dock": {
     "pinned": [
@@ -123,6 +134,25 @@
     "lock": 300,
     "screensaver": 150
   },
-  "plugins": [],
-  "version": 1
+  "plugins": [
+    {
+      "id": "andrinoff.yubikey-unlock"
+    },
+    {
+      "id": "andrinoff.lock"
+    },
+    {
+      "id": "jvdp.launcher"
+    },
+    {
+      "id": "typecraft.omacast"
+    }
+  ],
+  "version": 1,
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
+  "cloneSourceRestores": [
+    "andrinoff.lock"
+  ]
 }

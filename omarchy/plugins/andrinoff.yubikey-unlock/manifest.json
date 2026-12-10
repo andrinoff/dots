@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "andrinoff.yubikey-unlock",
+  "name": "1Password YubiKey Unlock",
+  "version": "1.0.0",
+  "author": "andrinoff",
+  "description": "Unlocks a locked 1Password window with the password kept in pass, asking for the YubiKey PIN in an Omarchy-style card.",
+  "kinds": ["service"],
+  "keepLoaded": true,
+  "entryPoints": { "service": "Service.qml" }
+}

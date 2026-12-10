@@ -1,0 +1,5 @@
+{
+  "label": "Enter your YubiKey PIN to unlock 1Password",
+  "enterPin": "YubiKey PIN",
+  "cancel": "Cancel"
+}
