@@ -55,7 +55,6 @@ lsp = ["warn","error"]
 reload = ["off"]
 theme = ["off"]
 
-
 [keybinds]
 command-palette = "ctrl+p"
 pane-command-line = "ctrl+;"

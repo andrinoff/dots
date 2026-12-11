@@ -1,12 +1,13 @@
 {
   "bar": {
     "background": "none",
+    "id": "andrinoff.bar",
     "layout": {
       "center": [
         {
-          "format": "ddd d MMM h:mm AP",
-          "formatAlt": "d MMMM 'W'ww yyyy",
           "id": "andrinoff.clock",
+          "format": "h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
           "verticalFormat": "HH\n—\nmm",
           "weekStartDay": "monday"
         }
@@ -110,25 +111,25 @@
         },
         {
           "id": "neroa.ringlight"
+        },
+        {
+          "id": "io.github.rvcabc.logitech"
         }
       ]
     },
-    "position": "bottom",
-    "id": "andrinoff.bar"
+    "position": "bottom"
   },
+  "cloneSourceRestores": [
+    "andrinoff.lock"
+  ],
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
   "dock": {
-    "pinned": [
-      "folio",
-      "omarchy-browser",
-      "omarchy-terminal",
-      "omacalc",
-      "omawrite",
-      "hype",
-      "monologue",
-      "cliamp"
-    ],
+    "background": "none",
+    "pinned": [],
     "position": "bottom",
-    "visibility": "hidden"
+    "visibility": "off"
   },
   "idle": {
     "lock": 300,
@@ -148,11 +149,5 @@
       "id": "typecraft.omacast"
     }
   ],
-  "version": 1,
-  "disabledPlugins": [
-    "omarchy.lock"
-  ],
-  "cloneSourceRestores": [
-    "andrinoff.lock"
-  ]
+  "version": 1
 }
