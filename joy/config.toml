@@ -83,7 +83,7 @@ shell = ["ash"]
 
 [layout]
 commands = ["crush", "size 30", "wincmd h"]
-zoom-and-enhance = true
+# zoom-and-enhance = true
 
 [mappings]
 "space q" = "wqa"

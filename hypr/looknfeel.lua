@@ -1,10 +1,10 @@
 -- Change the default Omarchy look'n'feel.
 
 -- Cursor theme and size.
-hl.env("XCURSOR_THEME", "Hackneyed-Dark")
-hl.env("XCURSOR_SIZE", "10")
-hl.env("HYPRCURSOR_THEME", "Hackneyed-Dark")
-hl.env("HYPRCURSOR_SIZE", "10")
+hl.env("XCURSOR_THEME", "Bibata-Modern-Ice")
+hl.env("XCURSOR_SIZE", "6")
+hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Ice")
+hl.env("HYPRCURSOR_SIZE", "6")
 
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients
@@ -71,10 +71,23 @@ hl.animation({ leaf = "border", enabled = true, speed = 5, bezier = "pen" })
 hl.animation({ leaf = "fadeDim", enabled = true, speed = 4, bezier = "pen" })
 hl.animation({ leaf = "workspaces", enabled = true, speed = 2.4, bezier = "spring", style = "slidevert" })
 
--- Keep windows clear of the MacBook notch now that the bar sits at the bottom.
+-- Keep windows clear of the MacBook notch while the bar sits at the bottom.
+-- A top bar already covers the notch, so the extra gap goes with it. The bar
+-- reloads Hyprland whenever it moves, so this follows it.
+local function bar_on_top()
+  local file = io.open(os.getenv("HOME") .. "/.config/omarchy/shell.json", "r")
+  if not file then return true end
+  local text = file:read("a")
+  file:close()
+  local bar = text:match('"bar"%s*:%s*(%b{})') or ""
+  local position = bar:gsub("%b[]", ""):match('"position"%s*:%s*"(%a+)"')
+  return position == nil or position == "top"
+end
+local notch_top = bar_on_top() and 8 or 40
+
 hl.workspace_rule({
   workspace = "m[eDP-1]",
-  gaps_out = { top = 40, right = 16, bottom = 16, left = 16 },
+  gaps_out = { top = notch_top, right = 16, bottom = 16, left = 16 },
 })
 hl.animation({ leaf = "specialWorkspace", enabled = true, speed = 3.4, bezier = "pen", style = "slidefadevert 20%" })
 
@@ -85,7 +98,7 @@ hl.workspace_rule({
 })
 hl.workspace_rule({
   workspace = "m[eDP-1] w[tv1]",
-  gaps_out = { top = 40, right = 150, bottom = 16, left = 150 },
+  gaps_out = { top = notch_top, right = 150, bottom = 16, left = 150 },
 })
 
 -- https://wiki.hypr.land/Configuring/Layouts/Scrolling-Layout/

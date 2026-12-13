@@ -38,7 +38,7 @@
   "enable_split_pane": true,
   "split_pane_orientation": "vertical",
   "disable_spell_suggestions": true,
-  "theme": "Sketchbook",
+  "theme": "Dracula",
   "date_format": "DD/MM/YYYY HH:MM",
   "has_seen_setup_guide": true,
   "mouse_enabled": true,

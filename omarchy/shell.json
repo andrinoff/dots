@@ -5,9 +5,12 @@
     "layout": {
       "center": [
         {
-          "id": "andrinoff.clock",
+          "id": "omarchy.weather"
+        },
+        {
           "format": "h:mm AP",
           "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "andrinoff.clock",
           "verticalFormat": "HH\n—\nmm",
           "weekStartDay": "monday"
         }
@@ -15,40 +18,68 @@
       "centerBegin": [],
       "centerEnd": [
         {
-          "id": "omarchy.weather"
-        },
-        {
+          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Tbilisi",
-              "zone": "Asia/Tbilisi"
+              "zone": "Asia/Tbilisi",
+              "people": [
+                "@andrinoff"
+              ]
             },
             {
               "name": "Los Angeles",
+              "zone": "America/Los_Angeles",
               "people": [
                 "@fablemodem"
-              ],
-              "zone": "America/Los_Angeles"
+              ]
             },
             {
               "name": "New York",
+              "zone": "America/New_York",
               "people": [
-                "@meowgorithm"
-              ],
-              "zone": "America/New_York"
+                "@meowgorithm",
+                "Emily Monen"
+              ]
             },
             {
+              "name": "Cedarville",
+              "zone": "America/Chicago",
               "lat": 32.61263,
               "lon": -87.66945,
-              "name": "Cedarville",
+              "region": "Alabama, US",
               "people": [
                 "@taciturnaxolotl"
-              ],
-              "region": "Alabama, US",
-              "zone": "America/Chicago"
+              ]
+            },
+            {
+              "name": "Joinville",
+              "zone": "America/Sao_Paulo",
+              "lat": -26.30444,
+              "lon": -48.84556,
+              "region": "Santa Catarina, BR",
+              "people": [
+                "@andreynering"
+              ]
+            },
+            {
+              "name": "Cairo",
+              "zone": "Africa/Cairo",
+              "people": [
+                "@sam0uly"
+              ]
+            },
+            {
+              "name": "Denver",
+              "zone": "America/Denver",
+              "lat": 39.73915,
+              "lon": -104.9847,
+              "region": "Colorado, US",
+              "people": [
+                "@amolith"
+              ]
             }
           ],
-          "id": "omarchy.elsewhen",
           "units": "C"
         }
       ],
@@ -117,13 +148,15 @@
         }
       ]
     },
-    "position": "bottom"
+    "position": "top"
   },
   "cloneSourceRestores": [
-    "andrinoff.lock"
+    "andrinoff.lock",
+    "andrinoff.notifications"
   ],
   "disabledPlugins": [
-    "omarchy.lock"
+    "omarchy.lock",
+    "omarchy.notifications"
   ],
   "dock": {
     "background": "none",
@@ -147,6 +180,9 @@
     },
     {
       "id": "typecraft.omacast"
+    },
+    {
+      "id": "andrinoff.notifications"
     }
   ],
   "version": 1

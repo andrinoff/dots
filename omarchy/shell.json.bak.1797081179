@@ -1,0 +1,184 @@
+{
+  "bar": {
+    "background": "none",
+    "id": "andrinoff.bar",
+    "layout": {
+      "center": [
+        {
+          "id": "omarchy.weather"
+        },
+        {
+          "format": "h:mm AP",
+          "formatAlt": "d MMMM 'W'ww yyyy",
+          "id": "andrinoff.clock",
+          "verticalFormat": "HH\n—\nmm",
+          "weekStartDay": "monday"
+        }
+      ],
+      "centerBegin": [],
+      "centerEnd": [
+        {
+          "id": "omarchy.elsewhen",
+          "cities": [
+            {
+              "name": "Tbilisi",
+              "zone": "Asia/Tbilisi",
+              "people": [
+                "@andrinoff"
+              ]
+            },
+            {
+              "name": "Los Angeles",
+              "zone": "America/Los_Angeles",
+              "people": [
+                "@fablemodem"
+              ]
+            },
+            {
+              "name": "New York",
+              "zone": "America/New_York",
+              "people": [
+                "@meowgorithm",
+                "Emily Monen"
+              ]
+            },
+            {
+              "name": "Cedarville",
+              "zone": "America/Chicago",
+              "lat": 32.61263,
+              "lon": -87.66945,
+              "region": "Alabama, US",
+              "people": [
+                "@taciturnaxolotl"
+              ]
+            },
+            {
+              "name": "Joinville",
+              "zone": "America/Sao_Paulo",
+              "lat": -26.30444,
+              "lon": -48.84556,
+              "region": "Santa Catarina, BR",
+              "people": [
+                "@andreynering"
+              ]
+            },
+            {
+              "name": "Cairo",
+              "zone": "Africa/Cairo",
+              "people": [
+                "@sam0uly"
+              ]
+            },
+            {
+              "name": "Denver",
+              "zone": "America/Denver",
+              "lat": 39.73915,
+              "lon": -104.9847,
+              "region": "Colorado, US",
+              "people": [
+                "@amolith"
+              ]
+            }
+          ],
+          "units": "C"
+        }
+      ],
+      "left": [
+        {
+          "id": "andrinoff.workspaces"
+        },
+        {
+          "albumArtOnly": true,
+          "albumArtSize": 15,
+          "hideWhenIdle": true,
+          "id": "dealenx.media-play-control",
+          "showControls": false,
+          "showSeekControls": false
+        },
+        {
+          "id": "omarchy.indicators"
+        }
+      ],
+      "right": [
+        {
+          "id": "omarchy.tray"
+        },
+        {
+          "id": "superwhisper.pods"
+        },
+        {
+          "id": "io.github.mivor7.stats"
+        },
+        {
+          "defaultTop": "btop",
+          "id": "codesdilkhush.sysmon",
+          "showPercentage": true
+        },
+        {
+          "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "omarchy.network"
+        },
+        {
+          "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "omarchy.mv7plus"
+        },
+        {
+          "id": "omarchy.audio"
+        },
+        {
+          "id": "omarchy.power"
+        }
+      ],
+      "tray": [
+        {
+          "id": "omarchy.monitor"
+        },
+        {
+          "id": "omarchy.tailscale"
+        },
+        {
+          "id": "neroa.ringlight"
+        },
+        {
+          "id": "io.github.rvcabc.logitech"
+        }
+      ]
+    },
+    "position": "top"
+  },
+  "cloneSourceRestores": [
+    "andrinoff.lock"
+  ],
+  "disabledPlugins": [
+    "omarchy.lock"
+  ],
+  "dock": {
+    "background": "none",
+    "pinned": [],
+    "position": "bottom",
+    "visibility": "off"
+  },
+  "idle": {
+    "lock": 300,
+    "screensaver": 150
+  },
+  "plugins": [
+    {
+      "id": "andrinoff.yubikey-unlock"
+    },
+    {
+      "id": "andrinoff.lock"
+    },
+    {
+      "id": "jvdp.launcher"
+    },
+    {
+      "id": "typecraft.omacast"
+    }
+  ],
+  "version": 1
+}

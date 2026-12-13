@@ -1645,7 +1645,8 @@ Item {
   }
 
   onRequestedTransparentChanged: scheduleTransparentForegroundRefresh()
-  onPositionChanged: scheduleTransparentForegroundRefresh()
+  // looknfeel.lua sizes the MacBook notch gap from the bar's edge.
+  onPositionChanged: { scheduleTransparentForegroundRefresh(); Util.execDetached("hyprctl reload") }
   onThemeForegroundChanged: scheduleTransparentForegroundRefresh()
   onThemeContrastForegroundChanged: scheduleTransparentForegroundRefresh()
 
@@ -1911,7 +1912,8 @@ Item {
 
     readonly property int depth: root.mistDepthFor(screen)
 
-    visible: root.requestedTransparent && !root.barHidden
+    // Mapped only while the mist is up: each mapped window holds a GPU queue.
+    visible: root.requestedTransparent && !root.barHidden && root.mistLevel > 0
     color: "transparent"
     surfaceFormat.opaque: false
     exclusionMode: ExclusionMode.Ignore
@@ -2312,7 +2314,8 @@ Item {
           active: barWindow.centerBesideRight
           besideRight: true
           anchors.right: rightModules.left
-          anchors.rightMargin: Style.space(4)
+          // Room for both labels' padding and their offset lines.
+          anchors.rightMargin: Style.space(28)
           anchors.top: parent.top
           anchors.bottom: parent.bottom
         }
@@ -2628,7 +2631,9 @@ Item {
     readonly property int lift: 3
     visible: !root.vertical && span > 0
     x: target ? target.x - pad : 0
-    y: lift
+    // Centred on the widgets, which stay centred however thick a notch floor
+    // makes the strip.
+    y: parent ? Math.round((parent.height - height) / 2) : lift
     width: span + pad * 2
     height: root.barSize - lift * 2
 
