@@ -1,9 +1,9 @@
 -- Change the default Omarchy look'n'feel.
 
 -- Cursor theme and size.
-hl.env("XCURSOR_THEME", "Bibata-Modern-Ice")
+hl.env("XCURSOR_THEME", "XCursor-Pro-Dark")
 hl.env("XCURSOR_SIZE", "6")
-hl.env("HYPRCURSOR_THEME", "Bibata-Modern-Ice")
+hl.env("HYPRCURSOR_THEME", "XCursor-Pro-Dark")
 hl.env("HYPRCURSOR_SIZE", "6")
 
 -- Opt another application in to Omarchy's standard transparency.
