@@ -1,10 +1,10 @@
 -- Change the default Omarchy look'n'feel.
 
 -- Cursor theme and size.
-hl.env("XCURSOR_THEME", "XCursor-Pro-Dark")
-hl.env("XCURSOR_SIZE", "6")
-hl.env("HYPRCURSOR_THEME", "XCursor-Pro-Dark")
-hl.env("HYPRCURSOR_SIZE", "6")
+hl.env("XCURSOR_THEME", "Notwaita-Black")
+hl.env("XCURSOR_SIZE", "12")
+hl.env("HYPRCURSOR_THEME", "Notwaita-Black")
+hl.env("HYPRCURSOR_SIZE", "12")
 
 -- Opt another application in to Omarchy's standard transparency.
 -- Find its class with: hyprctl clients

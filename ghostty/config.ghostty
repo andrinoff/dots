@@ -38,6 +38,8 @@ background-blur = 20
 
 # --- Font & Terminal ---
 font-family = "MonoLisa"
+# Nerd Font icons MonoLisa lacks, newer than Ghostty's built-in ones.
+font-family = "Symbols Nerd Font Mono"
 font-size = 11
 font-feature = calt
 font-feature = liga
@@ -45,7 +47,9 @@ font-feature = dlig
 adjust-cell-height = 0%
 # Italics (comments, hints) in Maple Mono's cursive, like notes in the margin
 font-family-italic = "Maple Mono NF"
+font-family-italic = "Symbols Nerd Font Mono"
 font-family-bold-italic = "Maple Mono NF"
+font-family-bold-italic = "Symbols Nerd Font Mono"
 # font-style = Book
 # font-style-bold = Bold
 # font-style-italic = Book Italic

@@ -1,8 +1,10 @@
 theme sketchbook
 icons papercraft
-background 03-hands.jpg
+background 04-saturn.jpg
 repo omarchy/themes/autumn https://github.com/SirJul1337/omarchy-autumn-theme.git
 repo omarchy/themes/ayaka https://github.com/abhijeet-swami/omarchy-ayaka-theme
+repo omarchy/plugins/bwzkk.vibrance https://github.com/bwz-kk/omarchy-vibrance.git
+repo omarchy/plugins/cyberzensec.fan https://github.com/CyberZenSec/omarchy-fan.git
 repo omarchy/plugins/io.github.mivor7.stats https://github.com/mivor7/omarchy-stats.git
 repo omarchy/plugins/io.github.rvcabc.logitech https://github.com/rvcabc/omarchy-logitech
 repo omarchy/plugins/jvdp.launcher https://github.com/jvdp11/omarchy-launcher.git

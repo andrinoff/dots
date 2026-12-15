@@ -1,6 +1,6 @@
 {
   "bar": {
-    "background": "none",
+    "background": "glassy",
     "id": "andrinoff.bar",
     "layout": {
       "center": [
@@ -18,68 +18,68 @@
       "centerBegin": [],
       "centerEnd": [
         {
-          "id": "omarchy.elsewhen",
           "cities": [
             {
               "name": "Tbilisi",
-              "zone": "Asia/Tbilisi",
               "people": [
                 "@andrinoff"
-              ]
+              ],
+              "zone": "Asia/Tbilisi"
             },
             {
               "name": "Los Angeles",
-              "zone": "America/Los_Angeles",
               "people": [
                 "@fablemodem"
-              ]
+              ],
+              "zone": "America/Los_Angeles"
             },
             {
               "name": "New York",
-              "zone": "America/New_York",
               "people": [
                 "@meowgorithm",
                 "Emily Monen"
-              ]
+              ],
+              "zone": "America/New_York"
             },
             {
-              "name": "Cedarville",
-              "zone": "America/Chicago",
               "lat": 32.61263,
               "lon": -87.66945,
-              "region": "Alabama, US",
+              "name": "Cedarville",
               "people": [
                 "@taciturnaxolotl"
-              ]
+              ],
+              "region": "Alabama, US",
+              "zone": "America/Chicago"
             },
             {
-              "name": "Joinville",
-              "zone": "America/Sao_Paulo",
               "lat": -26.30444,
               "lon": -48.84556,
-              "region": "Santa Catarina, BR",
+              "name": "Joinville",
               "people": [
                 "@andreynering"
-              ]
+              ],
+              "region": "Santa Catarina, BR",
+              "zone": "America/Sao_Paulo"
             },
             {
               "name": "Cairo",
-              "zone": "Africa/Cairo",
               "people": [
                 "@sam0uly"
-              ]
+              ],
+              "zone": "Africa/Cairo"
             },
             {
-              "name": "Denver",
-              "zone": "America/Denver",
               "lat": 39.73915,
               "lon": -104.9847,
-              "region": "Colorado, US",
+              "name": "Denver",
               "people": [
                 "@amolith"
-              ]
+              ],
+              "region": "Colorado, US",
+              "zone": "America/Denver"
             }
           ],
+          "id": "omarchy.elsewhen",
           "units": "C"
         }
       ],
@@ -107,15 +107,15 @@
           "id": "superwhisper.pods"
         },
         {
-          "id": "io.github.mivor7.stats"
-        },
-        {
           "defaultTop": "btop",
           "id": "codesdilkhush.sysmon",
           "showPercentage": true
         },
         {
           "id": "omarchy.keyboard-layout"
+        },
+        {
+          "id": "io.github.mivor7.stats"
         },
         {
           "id": "omarchy.network"
@@ -135,16 +135,19 @@
       ],
       "tray": [
         {
-          "id": "omarchy.monitor"
+          "id": "omarchy.tailscale"
         },
         {
-          "id": "omarchy.tailscale"
+          "id": "omarchy.monitor"
         },
         {
           "id": "neroa.ringlight"
         },
         {
           "id": "io.github.rvcabc.logitech"
+        },
+        {
+          "id": "cyberzensec.fan"
         }
       ]
     },

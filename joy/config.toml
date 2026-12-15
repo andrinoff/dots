@@ -1,5 +1,5 @@
 [editor]
-theme = "rose-pine"
+theme = "nord"
 mode = "helix"
 high-fps = true
 smooth-scroll = false
@@ -14,7 +14,7 @@ breadcrumbs = true
 sticky-scroll = true
 indent-scope = false
 inlay-hints = true
-status-bar = ["mode", "git", "notification"]
+status-bar = ["mode", "git", "notification", "suggestions"]
 background = false
 cursor-shape = { normal = "block", insert = "block", select = "underline"}
 cursor-blink = false
@@ -28,6 +28,7 @@ wrap = false
 scrollbar = true
 completion-docs = true
 inline-diagnostics-when = "on-save"
+inline-diagnostics-icon = false
 git-blame = false
 bufferline = "never"
 cursor-color = {normal = "#fff", insert = "#fff", select = "#fff"}
@@ -45,12 +46,13 @@ insert = { text = "-- INSERT --", fg = "", bg = ""}
 select = { text = "-- VISUAL --", fg = "", bg = ""}
 
 [editor.status-bar-style]
+suggestions = { align = "right"}
 git = { align = "right",}
 
 [notifications]
 save = "status-bar"
 config = ["warn", "error"]
-hyper = ["warn", "error"]
+suggestions = ["warn", "error"]
 lsp = ["warn","error"]
 reload = ["off"]
 theme = ["off"]
@@ -82,7 +84,7 @@ t = "tree"
 shell = ["ash"]
 
 [layout]
-commands = ["crush", "size 30", "wincmd h"]
+commands = ["agent crush", "size 30", "wincmd h"]
 # zoom-and-enhance = true
 
 [mappings]
@@ -112,7 +114,11 @@ launch = { request = "launch", mode = "debug", program = "{dir}"}
 
 [ai]
 enabled = true
+agent = "pi"
 # edit_completions = false
+# logos = "nerdfont"
+
+[ai.crush]
 theme = true
 edits = "ask"
 yolo_review = false
@@ -122,3 +128,5 @@ follow = false
 [lua]
 paths = ["~/work/plugins"]
 disabled = ["loam"]
+
+#       
