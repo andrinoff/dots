@@ -1,5 +1,5 @@
 [editor]
-theme = "nord"
+theme = "rose-pine"
 mode = "helix"
 high-fps = true
 smooth-scroll = false
@@ -84,7 +84,7 @@ t = "tree"
 shell = ["ash"]
 
 [layout]
-commands = ["agent crush", "size 30", "wincmd h"]
+commands = ["agent", "size 30", "wincmd h"]
 # zoom-and-enhance = true
 
 [mappings]
