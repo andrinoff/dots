@@ -74,5 +74,6 @@
 hl.config({
   input = {
     kb_options = "omarchy:shift_caps_compose",
+    sensitivity = -0.5,
   },
 })

@@ -18,7 +18,7 @@ status-bar = ["mode", "git", "notification", "suggestions"]
 background = false
 cursor-shape = { normal = "block", insert = "block", select = "underline"}
 cursor-blink = false
-# relative-line-numbers = true
+relative-line-numbers = true
 cursor-number-align = "left"
 problems-all-files = true
 command-line = "float"

@@ -104,9 +104,6 @@
           "id": "omarchy.tray"
         },
         {
-          "id": "superwhisper.pods"
-        },
-        {
           "defaultTop": "btop",
           "id": "codesdilkhush.sysmon",
           "showPercentage": true
@@ -122,6 +119,9 @@
         },
         {
           "id": "omarchy.bluetooth"
+        },
+        {
+          "id": "superwhisper.pods"
         },
         {
           "id": "omarchy.mv7plus"
