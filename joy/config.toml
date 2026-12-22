@@ -114,7 +114,7 @@ launch = { request = "launch", mode = "debug", program = "{dir}"}
 
 [ai]
 enabled = true
-agent = "pi"
+agent = "crush"
 # edit_completions = false
 # logos = "nerdfont"
 

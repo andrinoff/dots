@@ -27,13 +27,14 @@
 -- o.bind("SUPER + H", nil, "voxtype record toggle")
 -- o.bind("SUPER + PERIOD", nil, { panel = "omarchy.emojis" })
 
--- Focus and swap windows with Alt + dhtn (QWERTY hjkl positions), staying on the current monitor.
+-- Focus and swap windows with Alt + hjkl, staying on the current monitor.
+-- Replaces Alt + J (toggle split), Alt + K (keybindings) and Alt + L (cycle layout).
 -- Alt + arrows (and Shift) are left to apps for text navigation.
 for _, arrow in ipairs({ "LEFT", "RIGHT", "UP", "DOWN" }) do
   hl.unbind("ALT + " .. arrow)
   hl.unbind("ALT + SHIFT + " .. arrow)
 end
-for key, dir in pairs({ D = "l", H = "d", T = "u", N = "r" }) do
+for key, dir in pairs({ H = "l", J = "d", K = "u", L = "r" }) do
   o.rebind("ALT + " .. key, "Focus window " .. dir, hl.dsp.focus({ direction = dir }))
   o.rebind("ALT + SHIFT + " .. key, "Swap window " .. dir, hl.dsp.window.swap({ direction = dir }))
 end

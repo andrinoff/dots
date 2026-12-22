@@ -138,6 +138,9 @@
           "id": "omarchy.tailscale"
         },
         {
+          "id": "cyberzensec.fan"
+        },
+        {
           "id": "omarchy.monitor"
         },
         {
@@ -145,9 +148,6 @@
         },
         {
           "id": "io.github.rvcabc.logitech"
-        },
-        {
-          "id": "cyberzensec.fan"
         }
       ]
     },
