@@ -1,4 +1,5 @@
 [editor]
+config-in-editor = false
 theme = "rose-pine"
 mode = "helix"
 high-fps = true
@@ -17,7 +18,7 @@ inlay-hints = true
 status-bar = ["mode", "git", "notification", "suggestions"]
 background = false
 cursor-shape = { normal = "block", insert = "block", select = "underline"}
-cursor-blink = false
+cursor-blink = true
 relative-line-numbers = true
 cursor-number-align = "left"
 problems-all-files = true
