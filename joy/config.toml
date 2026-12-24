@@ -32,7 +32,7 @@ inline-diagnostics-when = "on-save"
 inline-diagnostics-icon = false
 git-blame = false
 bufferline = "never"
-cursor-color = {normal = "#fff", insert = "#fff", select = "#fff"}
+cursor-color = {normal = "#fff", insert = "#fff", select = "#fff", visual = "#ffffff"}
 whitespace = "none"
 hide-secrets = true
 match-brackets = false
@@ -85,6 +85,7 @@ t = "tree"
 shell = ["ash"]
 
 [layout]
+zoom-and-enhance = false
 commands = ["agent", "size 30", "wincmd h"]
 # zoom-and-enhance = true
 
