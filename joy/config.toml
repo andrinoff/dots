@@ -1,4 +1,6 @@
 [editor]
+auto-hover = false
+lsp-sleep = true
 status-bar-mode = "badge"
 show-status-bar = true
 config-in-editor = false
@@ -13,7 +15,7 @@ cursor-line = false
 scroll-off = 8
 rulers = []
 minimap = false
-breadcrumbs = false
+breadcrumbs = true
 sticky-scroll = true
 indent-scope = false
 inlay-hints = true
